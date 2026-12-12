@@ -36,5 +36,8 @@ hl.on("hyprland.start", function()
    -- ─── Tray applets ────────────────────────────────────────────────────────
    hl.exec_cmd("udiskie")
    hl.exec_cmd("blueman-applet")
+
+   -- ─── Whisrs overlay ──────────────────────────────────────────────────────
+   hl.exec_cmd("quickshell -c whisrs-overlay")
 end
 )

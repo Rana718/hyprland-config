@@ -142,3 +142,9 @@ bind_many({
    { "ALT + F2",       "playerctl play-pause" },
    { "ALT + F3",       "playerctl next" },
 }, { locked = true })
+
+-- ─── Whisrs Dictation ────────────────────────────────────────────────────────
+hl.bind(mod .. " + X", hl.dsp.exec_cmd("whisrs toggle"))
+
+-- ─── Oneleet daemon toggle (enable/disable based on current state) ───────────
+hl.bind(mod .. " + SHIFT + O", hl.dsp.exec_cmd(os.getenv("HOME") .. "/.local/bin/oneleet-toggle.sh"))
