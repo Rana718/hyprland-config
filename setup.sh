@@ -31,6 +31,7 @@ mkdir -p ~/.config/nvim/lua
 mkdir -p ~/.config/nvim/plugin
 mkdir -p ~/.config/fish
 mkdir -p ~/.config/quickshell
+mkdir -p ~/.config/MangoHud
 echo "✓ Directories ready"
 
 # ─── Hyprland ─────────────────────────────────────────────────────────────────
@@ -114,6 +115,11 @@ echo "✓ Fish config applied"
 echo "Applying Quickshell config..."
 cp -r "$DOTFILES_DIR/quickshell/"* ~/.config/quickshell/
 echo "✓ Quickshell config applied"
+
+# ─── MangoHud ─────────────────────────────────────────────────────────────────
+echo "Applying MangoHud config..."
+cp "$DOTFILES_DIR/MangoHud/MangoHud.conf" ~/.config/MangoHud/MangoHud.conf
+echo "✓ MangoHud config applied"
 
 # ─── SDDM theme ───────────────────────────────────────────────────────────────
 echo ""

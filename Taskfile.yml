@@ -25,6 +25,7 @@ tasks:
          - cp -r ~/.config/yazi/* yazi/
          - cp -r ~/.config/nvim/plugin nvim/plugin
          - mkdir -p quickshell && cp -r ~/.config/quickshell/* quickshell/
+         - mkdir -p MangoHud && cp ~/.config/MangoHud/MangoHud.conf MangoHud/MangoHud.conf
          - sudo cp /usr/share/sddm/themes/sugar-candy/theme.conf sddm/theme.conf
          - sudo cp /etc/sddm.conf.d/theme.conf sddm/sddm.conf
          - echo "✓ All configs updated"
@@ -50,6 +51,7 @@ tasks:
          - mkdir -p ~/.config/btop/themes && cp btop/btop.conf ~/.config/btop/ && cp -r btop/themes/* ~/.config/btop/themes/
          - mkdir -p ~/.config/nvim && cp nvim/init.lua ~/.config/nvim/init.lua && cp -r nvim/lua ~/.config/nvim/ && cp -r nvim/plugin ~/.config/nvim/
          - mkdir -p ~/.config/quickshell && cp -r quickshell/* ~/.config/quickshell/
+         - mkdir -p ~/.config/MangoHud && cp MangoHud/MangoHud.conf ~/.config/MangoHud/MangoHud.conf
          - sudo cp sddm/theme.conf /usr/share/sddm/themes/sugar-candy/theme.conf
          - sudo cp sddm/sddm.conf /etc/sddm.conf.d/theme.conf
          - echo "✓ All configs applied"

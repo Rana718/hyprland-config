@@ -66,7 +66,8 @@ sudo pacman -S --needed --noconfirm \
     qt5-quickcontrols2 \
     qt5-svg \
     neovim \
-    zed
+    zed \
+    mangohud
 
 echo "✓ Pacman packages installed"
 
