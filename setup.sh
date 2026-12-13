@@ -30,6 +30,7 @@ mkdir -p ~/.config/btop/themes
 mkdir -p ~/.config/nvim/lua
 mkdir -p ~/.config/nvim/plugin
 mkdir -p ~/.config/fish
+mkdir -p ~/.config/quickshell
 echo "✓ Directories ready"
 
 # ─── Hyprland ─────────────────────────────────────────────────────────────────
@@ -108,6 +109,11 @@ echo "Applying Fish config..."
 cp "$DOTFILES_DIR/fish/config.fish" ~/.config/fish/config.fish
 cp "$DOTFILES_DIR/fish/fish_plugins" ~/.config/fish/fish_plugins
 echo "✓ Fish config applied"
+
+# ─── Quickshell ───────────────────────────────────────────────────────────────
+echo "Applying Quickshell config..."
+cp -r "$DOTFILES_DIR/quickshell/"* ~/.config/quickshell/
+echo "✓ Quickshell config applied"
 
 # ─── SDDM theme ───────────────────────────────────────────────────────────────
 echo ""
